@@ -1,0 +1,111 @@
+[
+  {
+    "name": "whatsapp",
+    "constraints": {
+      "max_chars": 500,
+      "allow_emojis": true,
+      "allow_links": true
+    },
+    "format": {
+      "description": "WhatsApp Business API message template format",
+      "structure": {
+        "header": {
+          "type": "text",
+          "optional": true,
+          "max_chars": 60,
+          "allow_emojis": false,
+          "description": "Título o encabezado del mensaje (sin emojis)"
+        },
+        "body": {
+          "type": "text",
+          "required": true,
+          "max_chars": 500,
+          "allow_emojis": true,
+          "description": "Cuerpo principal del mensaje. Puede incluir variables %%variable%% y emojis"
+        },
+        "footer": {
+          "type": "text",
+          "optional": true,
+          "max_chars": 60,
+          "allow_emojis": false,
+          "description": "Texto pequeño al final (sin emojis, ej: 'Powered by...')"
+        },
+        "buttons": {
+          "optional": true,
+          "max_count": 3,
+          "types": ["quick_reply"],
+          "description": "Solo botones de respuesta rápida"
+        }
+      },
+      "note": "Para detalles completos del formato, consultar documentación oficial de WhatsApp Business API"
+    }
+  },
+  {
+    "name": "push",
+    "constraints": {
+      "max_chars": 100,
+      "allow_emojis": true,
+      "allow_links": true
+    },
+    "format": {
+      "description": "Mobile push notification format",
+      "structure": {
+        "title": {
+          "type": "text",
+          "required": true,
+          "max_chars": 50,
+          "description": "Título de la notificación"
+        },
+        "body": {
+          "type": "text",
+          "required": true,
+          "max_chars": 100,
+          "description": "Texto principal de la notificación"
+        },
+        "action": {
+          "type": "deeplink",
+          "optional": true,
+          "description": "URL o deeplink al hacer tap"
+        }
+      },
+      "reference": "Standard mobile push notification format (iOS/Android)"
+    }
+  },
+  {
+    "name": "email",
+    "constraints": {
+      "max_chars": 1000,
+      "allow_emojis": true,
+      "allow_links": true
+    },
+    "format": {
+      "description": "Email marketing format",
+      "structure": {
+        "subject": {
+          "type": "text",
+          "required": true,
+          "max_chars": 78,
+          "description": "Asunto del email"
+        },
+        "preheader": {
+          "type": "text",
+          "optional": true,
+          "max_chars": 100,
+          "description": "Preview text que aparece después del subject"
+        },
+        "body": {
+          "type": "html",
+          "required": true,
+          "max_chars": 1000,
+          "description": "Cuerpo del email. Puede ser HTML o texto plano"
+        },
+        "cta": {
+          "type": "button",
+          "optional": true,
+          "description": "Call-to-action principal con texto y link"
+        }
+      },
+      "reference": "Standard email marketing structure"
+    }
+  }
+]

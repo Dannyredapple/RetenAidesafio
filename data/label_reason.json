@@ -1,0 +1,32 @@
+[
+  {
+    "label": "new-user",
+    "reason": "welcome",
+    "description": "Dar la bienvenida a nuevos usuarios registrados."
+  },
+  {
+    "label": "recurrent-user",
+    "reason": "retention",
+    "description": "Evitar que usuarios recurrentes se fuguen o mostrar indicios de fuga."
+  },
+  {
+    "label": "recurrent-user",
+    "reason": "repeat-purchase",
+    "description": "Fomentar la compra recurrente en usuarios leales."
+  },
+  {
+    "label": "at-risk-user",
+    "reason": "re-activate",
+    "description": "Intentar reactivar usuarios que muestran señales de abandono."
+  },
+  {
+    "label": "churned",
+    "reason": "re-activate",
+    "description": "Recuperar usuarios que ya han abandonado el servicio."
+  },
+  {
+    "label": "casual",
+    "reason": "promote",
+    "description": "Promocionar upgrades o productos premium a usuarios casuales."
+  }
+]
